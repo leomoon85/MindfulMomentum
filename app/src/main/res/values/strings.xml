@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mindful Momentum</string>
+    <string name="reminder_channel_name">Quiet Reminders</string>
+    <string name="reminder_channel_desc">Gentle, user-chosen reminders for your small tasks.</string>
+</resources>
