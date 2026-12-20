@@ -168,15 +168,16 @@ class MindfulRepository(
      */
     suspend fun buyStarsRespectingCap(count: Int): Result<String> {
         val yearMonth = YearMonth.now().toString()
-        val cap = db.settingDao().getValue(SettingKeys.MONTHLY_PAID_STAR_CAP)?.toIntOrNull() ?: 10
+        val cap = db.settingDao().getValue(SettingKeys.MONTHLY_PAID_STAR_CAP)?.toIntOrNull()
+            ?: StarPolicy.DEFAULT_MONTHLY_PAID_CAP
         val alreadyPurchased = db.starLedgerDao().getMonthlyPurchased(yearMonth)
-        if (alreadyPurchased + count > cap) {
+        if (!StarPolicy.canPurchase(alreadyPurchased, count, cap)) {
             return Result.failure(
                 IllegalStateException("Monthly cap reached ($alreadyPurchased/$cap paid Stars). Earn Stars free with small tasks.")
             )
         }
         return starPurchaseProvider.purchaseStars(count).map { added ->
-            val rupees = if (added == 5) 49 else added * 10
+            val rupees = StarPolicy.priceInRupees(added)
             db.starLedgerDao().insert(
                 StarLedgerEntity(
                     delta = added,

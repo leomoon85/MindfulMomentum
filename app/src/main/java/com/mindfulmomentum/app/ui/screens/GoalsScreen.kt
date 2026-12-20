@@ -37,9 +37,11 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import com.mindfulmomentum.app.data.local.AppRuleEntity
 import com.mindfulmomentum.app.data.local.GoalEntity
+import com.mindfulmomentum.app.service.MindfulAccessibilityService
 import com.mindfulmomentum.app.ui.components.CalmCard
 import com.mindfulmomentum.app.ui.components.ScreenHeaderRow
 import com.mindfulmomentum.app.ui.components.StarBalancePill
@@ -64,6 +66,8 @@ fun GoalsScreen(
     var rewardLabel by remember { mutableStateOf("1 Star (20 min optional app time)") }
     var rewardType by remember { mutableStateOf("EARNED_TIME") }
     var remindMe by remember { mutableStateOf(false) }
+    val context = LocalContext.current
+    val watcherEnabled = remember(appRules) { MindfulAccessibilityService.isEnabled(context) }
 
     Column(
         modifier = Modifier
@@ -268,6 +272,36 @@ fun GoalsScreen(
                     style = MaterialTheme.typography.bodyMedium,
                     color = c.textSecondary
                 )
+                Spacer(Modifier.height(10.dp))
+                CalmCard(containerColor = if (watcherEnabled) c.sageSoft else c.slateSoft) {
+                    Text(
+                        text = if (watcherEnabled)
+                            "Automatic Mindful Unlocks: Active"
+                        else
+                            "Automatic Mindful Unlocks (optional)",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = if (watcherEnabled) c.sage else c.textPrimary
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "Checks only which app opened so your breathing pause appears automatically. Cannot read screen text, messages, or passwords.",
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = c.textSecondary
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    TextButton(
+                        onClick = {
+                            runCatching {
+                                context.startActivity(MindfulAccessibilityService.createSettingsIntent())
+                            }
+                        }
+                    ) {
+                        Text(
+                            text = if (watcherEnabled) "Manage in Accessibility Settings" else "Enable in Accessibility Settings",
+                            color = c.sage
+                        )
+                    }
+                }
             }
 
             items(appRules, key = { it.packageName }) { rule ->
