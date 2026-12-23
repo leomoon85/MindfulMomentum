@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "MindfulMomentum"
+rootProject.name = "Unrush"
 include(":app")

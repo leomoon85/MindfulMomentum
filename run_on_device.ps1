@@ -1,4 +1,4 @@
-﻿# Mindful Momentum — Install, Test & Launch Script (Windows PowerShell)
+# Mindful Momentum — Install, Test & Launch Script (Windows PowerShell)
 param(
     [switch]$SkipBuild
 )
@@ -25,4 +25,4 @@ Write-Host "Installing $Apk ..." -ForegroundColor Cyan
 & $Adb install -r $Apk
 
 Write-Host "Launching Unrush..." -ForegroundColor Green
-& $Adb shell am start -n "com.mindfulmomentum.app.debug/com.mindfulmomentum.app.MainActivity"
+& $Adb shell am start -n "com.peerloomlabs.unrush.debug/com.peerloomlabs.unrush.MainActivity"

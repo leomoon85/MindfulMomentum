@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.mindfulmomentum.app"
+    namespace = "com.peerloomlabs.unrush"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.mindfulmomentum.app"
+        applicationId = "com.peerloomlabs.unrush"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

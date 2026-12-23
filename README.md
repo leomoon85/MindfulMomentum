@@ -17,7 +17,7 @@ cd l:\projectz\mindful-momentum
 .\gradlew.bat :app:assembleDebug
 ```
 
-- **Package:** `com.mindfulmomentum.app` (debug suffix `.debug`)
+- **Package:** `com.peerloomlabs.unrush` (debug suffix `.debug`)
 - **Zero-Server Guarantee:** `AndroidManifest.xml` intentionally omits `android.permission.INTERNET`
 - **Stack:** Kotlin 2.0.21 · Jetpack Compose (Material 3) · Room 2.6.1 · WorkManager 2.9.1 · `UsageStatsManager` · `kotlinx.serialization` local JSON backup
 

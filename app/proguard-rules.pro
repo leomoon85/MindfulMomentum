@@ -7,7 +7,7 @@
 -keepclasseswithmembers class kotlinx.serialization.json.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
--keep,includedescriptorclasses class com.mindfulmomentum.app.**$$serializer { *; }
--keepclassmembers class com.mindfulmomentum.app.** {
+-keep,includedescriptorclasses class com.peerloomlabs.unrush.**$$serializer { *; }
+-keepclassmembers class com.peerloomlabs.unrush.** {
     *** Companion;
 }
