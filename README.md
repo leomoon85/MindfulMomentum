@@ -1,6 +1,6 @@
-# Mindful Momentum
+# Unrush *(formerly Mindful Momentum)*
 
-Mindful Momentum helps people build habits they choose, understand their phone-use patterns, and make social-media time more intentional. It supports everyday wellbeing—it does not diagnose addiction, label users against a generic "normal," or claim to reverse biological age.
+Unrush helps people build habits they choose, understand their phone-use patterns, and make social-media time more intentional. It supports everyday wellbeing—it does not diagnose addiction, label users against a generic "normal," or claim to reverse biological age.
 
 **Zero-Server, On-Device First:** All goals, tasks, Stars, screen-use baselines, and reflections stay **100% on the user's phone**—no backend server, no login, no ads, and no cloud tracking.
 

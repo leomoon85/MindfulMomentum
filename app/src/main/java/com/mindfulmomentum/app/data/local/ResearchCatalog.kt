@@ -42,7 +42,7 @@ object ResearchCatalog {
             citationMeta = "2010 · Longitudinal habit study (Lally et al., UCL)",
             summary = "Researchers tracked 96 adults building new daily routines over 12 weeks. Habits took a median of 66 days (ranging from 18 to 254 days) to feel automatic—not 21 days. Crucially, missing a single opportunity did not materially weaken habit formation.",
             uncertainty = "Every person and habit complexity varies widely; simpler routines settle faster than demanding ones.",
-            appImplication = "Mindful Momentum shows your active days over the past week and protects rest days instead of resetting streaks to zero."
+            appImplication = "Unrush shows your active days over the past week and protects rest days instead of resetting streaks to zero."
         ),
         ResearchArticle(
             id = "mindful_friction_one_sec",
@@ -102,7 +102,7 @@ object ResearchCatalog {
             citationMeta = "2025 · 13th IEEE CONISOFT (Lezama-López et al.) & Calm Tech principles",
             summary = "Clear visual hierarchy, low cognitive load, muted colors, and user-controlled reminders help people engage sustainably without feeling overwhelmed or exhausted by repetitive prompts.",
             uncertainty = "Design strategies are effective only when aligned with user goals—never when used to trap attention inside an app.",
-            appImplication = "Mindful Momentum uses no red unread badges, caps quiet reminders automatically after 2 skips, and keeps visits short."
+            appImplication = "Unrush uses no red unread badges, caps quiet reminders automatically after 2 skips, and keeps visits short."
         ),
         ResearchArticle(
             id = "dna_methylation_epigenomes",
@@ -112,7 +112,7 @@ object ResearchCatalog {
             citationMeta = "2026 · Epigenomes systematic review & exploratory meta-analysis (PMID 42647199)",
             summary = "An exploratory review found preliminary associations between problematic digital use and DNA methylation differences in peripheral tissue (blood or saliva) near genes involved in stress response, mood, and circadian rhythms.",
             uncertainty = "The evidence base is small and heterogeneous. It cannot prove cause and effect, measure biological-age reversal, or serve as a reliable individual risk test.",
-            appImplication = "Mindful Momentum treats DNA and epigenetics purely as an educational topic—never as an input for goals, labels, or app limits.",
+            appImplication = "Unrush treats DNA and epigenetics purely as an educational topic—never as an input for goals, labels, or app limits.",
             showEpigeneticsFooter = true
         )
     )

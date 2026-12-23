@@ -200,7 +200,7 @@ private fun ResearchArticleCard(
             ) {
                 Column(modifier = Modifier.padding(12.dp)) {
                     Text(
-                        "What this means in Mindful Momentum",
+                        "What this means in Unrush",
                         style = MaterialTheme.typography.labelLarge,
                         color = c.sage
                     )
@@ -220,7 +220,7 @@ private fun ResearchArticleCard(
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     Text(
-                        text = "DNA and epigenetics research is included purely for learning. Mindful Momentum never uses biological claims to label you, set goals, or restrict apps.",
+                        text = "DNA and epigenetics research is included purely for learning. Unrush never uses biological claims to label you, set goals, or restrict apps.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = c.textPrimary,
                         modifier = Modifier.padding(12.dp)

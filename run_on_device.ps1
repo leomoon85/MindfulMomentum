@@ -24,5 +24,5 @@ Write-Host "Checking connected devices..." -ForegroundColor Cyan
 Write-Host "Installing $Apk ..." -ForegroundColor Cyan
 & $Adb install -r $Apk
 
-Write-Host "Launching Mindful Momentum..." -ForegroundColor Green
+Write-Host "Launching Unrush..." -ForegroundColor Green
 & $Adb shell am start -n "com.mindfulmomentum.app.debug/com.mindfulmomentum.app.MainActivity"

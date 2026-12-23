@@ -1,4 +1,4 @@
-# Mindful Momentum — Research-Backed Design Language (`v1.0`)
+# Unrush *(formerly Mindful Momentum)* — Research-Backed Design Language (`v1.0`)
 
 > **Design North Star:** *"Still Water, Gentle Choice."*  
 > Mindful Momentum should look and feel **fundamentally different** from social-media apps engineered to capture attention. Every pixel lowers visual agitation, respects the user's periphery, and makes leaving the app feel just as calm as opening it.

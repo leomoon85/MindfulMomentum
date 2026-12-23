@@ -1,4 +1,4 @@
-# Mindful Momentum — v1 Product Spec & Screen Map
+# Unrush *(formerly Mindful Momentum)* — v1 Product Spec & Screen Map
 
 > **Product Principle:** Mindful Momentum helps users build habits they choose, notice their own phone-use patterns, and make social-media time more intentional. Every feature must preserve **user agency**, avoid **diagnostic or shaming language**, and minimize unnecessary time spent *inside* the app.
 >
