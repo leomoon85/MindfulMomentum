@@ -28,4 +28,4 @@ You can export a local JSON backup or permanently clear all local data at any ti
 Unrush supports everyday wellbeing and habit building. It does **not** diagnose addiction, provide medical or clinical treatment, or make claims about reversing biological age. Research summaries in the **Research Corner** are educational only.
 
 ## 5. Contact
-For privacy questions or support regarding Unrush, contact Peerloom Labs via the developer contact email listed on the Google Play Store page.
+For privacy questions or support regarding Unrush, contact Peerloom Labs at **peerloomlabs@gmail.com**.

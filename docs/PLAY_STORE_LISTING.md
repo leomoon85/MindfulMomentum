@@ -5,7 +5,9 @@
 - **Package ID:** `com.peerloomlabs.unrush`
 - **Category:** Health & Fitness (or Productivity)
 - **Developer:** Peerloom Labs
-- **Contact Email:** *(add your Play Console support email)*
+- **Default Language:** `English (United Kingdom) – en-GB`
+- **Contact Email:** `peerloomlabs@gmail.com`
+- **Privacy Policy URL:** `https://github.com/leomoon85/MindfulMomentum/blob/main/PRIVACY_POLICY.md`
 
 ## Short Description (79 / 80 chars)
 ```
@@ -39,7 +41,7 @@ Unrush supports everyday wellbeing and habit building. It does not diagnose addi
 
 ## Closed Testing Release Notes (`1.0.0`, `versionCode 1`)
 ```
-<en-US>
+<en-GB>
 First closed-testing release of Unrush (com.peerloomlabs.unrush):
 • Personal goals, small tasks, and guilt-free rest days
 • Optional Mindful Unlock breathing pause for selected social apps (with opt-in Accessibility Service)
@@ -47,7 +49,7 @@ First closed-testing release of Unrush (com.peerloomlabs.unrush):
 • On-device Personal Baseline summaries via optional Usage Access
 • Quiet local reminders, Weekly Reflection, and offline Research Corner
 • Zero servers, zero ads, no INTERNET permission
-</en-US>
+</en-GB>
 ```
 
 ## Google Play Data Safety Form (Exact Answers)
